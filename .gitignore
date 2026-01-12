@@ -1,0 +1,25 @@
+# Android / Gradle
+.gradle/
+build/
+**/build/
+local.properties
+.idea/
+*.iml
+
+# Kotlin/Java
+*.class
+out/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Python backend
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Generated media/temp
+*.tmp
