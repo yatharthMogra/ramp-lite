@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#f3f6fb"/>
+  <rect x="0" y="0" width="1080" height="170" fill="#ffffff"/>
+  <text x="100" y="105" font-family="Arial, sans-serif" font-size="52" fill="#111827">Budgets</text>
+  <rect x="70" y="240" width="940" height="250" rx="24" fill="#ffffff" stroke="#d7dee8"/>
+  <text x="110" y="320" font-family="Arial, sans-serif" font-size="40" fill="#111827">NYC Trip</text>
+  <text x="110" y="372" font-family="Arial, sans-serif" font-size="30" fill="#4b5563">Limit: $5,000</text>
+  <text x="110" y="418" font-family="Arial, sans-serif" font-size="30" fill="#4b5563">Remaining: $980</text>
+  <rect x="810" y="280" width="150" height="56" rx="28" fill="#fef3c7"/>
+  <text x="885" y="317" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#92400e">Warning</text>
+  <rect x="70" y="530" width="940" height="250" rx="24" fill="#ffffff" stroke="#d7dee8"/>
+  <text x="110" y="610" font-family="Arial, sans-serif" font-size="40" fill="#111827">Team X</text>
+  <text x="110" y="662" font-family="Arial, sans-serif" font-size="30" fill="#4b5563">Limit: $12,000</text>
+  <text x="110" y="708" font-family="Arial, sans-serif" font-size="30" fill="#4b5563">Remaining: $7,400</text>
+  <rect x="840" y="570" width="120" height="56" rx="28" fill="#dcfce7"/>
+  <text x="900" y="607" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#166534">OK</text>
+  <rect x="70" y="820" width="940" height="250" rx="24" fill="#ffffff" stroke="#d7dee8"/>
+  <text x="110" y="900" font-family="Arial, sans-serif" font-size="40" fill="#111827">Vendor ABC</text>
+  <text x="110" y="952" font-family="Arial, sans-serif" font-size="30" fill="#4b5563">Limit: $3,500</text>
+  <text x="110" y="998" font-family="Arial, sans-serif" font-size="30" fill="#4b5563">Remaining: -$220</text>
+  <rect x="790" y="860" width="170" height="56" rx="28" fill="#fee2e2"/>
+  <text x="875" y="897" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#b91c1c">Over limit</text>
+  <circle cx="920" cy="1700" r="74" fill="#0f766e"/>
+  <text x="920" y="1720" font-family="Arial, sans-serif" font-size="72" text-anchor="middle" fill="#ffffff">+</text>
+</svg>

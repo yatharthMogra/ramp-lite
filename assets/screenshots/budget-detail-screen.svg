@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#f2f5fa"/>
+  <rect x="0" y="0" width="1080" height="170" fill="#ffffff"/>
+  <text x="90" y="105" font-family="Arial, sans-serif" font-size="48" fill="#111827">Budget Detail</text>
+  <rect x="70" y="230" width="940" height="370" rx="24" fill="#ffffff" stroke="#d7dee8"/>
+  <text x="110" y="300" font-family="Arial, sans-serif" font-size="42" fill="#111827">NYC Trip</text>
+  <text x="110" y="355" font-family="Arial, sans-serif" font-size="30" fill="#4b5563">Limit: $5,000</text>
+  <text x="110" y="405" font-family="Arial, sans-serif" font-size="30" fill="#4b5563">Spent: $4,020</text>
+  <text x="110" y="455" font-family="Arial, sans-serif" font-size="30" fill="#4b5563">Remaining: $980</text>
+  <rect x="110" y="500" width="860" height="26" rx="13" fill="#e5e7eb"/>
+  <rect x="110" y="500" width="705" height="26" rx="13" fill="#f59e0b"/>
+  <text x="110" y="680" font-family="Arial, sans-serif" font-size="38" fill="#111827">Recent Transactions</text>
+  <rect x="70" y="730" width="940" height="190" rx="20" fill="#ffffff" stroke="#d7dee8"/>
+  <text x="110" y="800" font-family="Arial, sans-serif" font-size="34" fill="#111827">Delta Airlines - $620</text>
+  <text x="110" y="850" font-family="Arial, sans-serif" font-size="28" fill="#4b5563">Travel " Feb 28, 2026</text>
+  <rect x="70" y="950" width="940" height="190" rx="20" fill="#ffffff" stroke="#d7dee8"/>
+  <text x="110" y="1020" font-family="Arial, sans-serif" font-size="34" fill="#111827">Hilton - $380</text>
+  <text x="110" y="1070" font-family="Arial, sans-serif" font-size="28" fill="#4b5563">Lodging " Feb 29, 2026</text>
+  <rect x="70" y="1180" width="940" height="92" rx="16" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="540" y="1238" font-family="Arial, sans-serif" font-size="34" text-anchor="middle" fill="#92400e">Approaching limit</text>
+  <circle cx="920" cy="1700" r="74" fill="#0f766e"/>
+  <text x="920" y="1720" font-family="Arial, sans-serif" font-size="72" text-anchor="middle" fill="#ffffff">+</text>
+</svg>

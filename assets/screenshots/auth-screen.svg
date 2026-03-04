@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f8ff"/>
+      <stop offset="100%" stop-color="#eef4f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect x="120" y="220" width="840" height="1480" rx="48" fill="#ffffff" stroke="#d8e1eb"/>
+  <text x="540" y="420" font-family="Arial, sans-serif" font-size="62" text-anchor="middle" fill="#111827">RampPay Lite</text>
+  <text x="540" y="480" font-family="Arial, sans-serif" font-size="30" text-anchor="middle" fill="#6b7280">Track budgets with confidence</text>
+  <rect x="200" y="620" width="680" height="96" rx="16" fill="#f8fafc" stroke="#d1d5db"/>
+  <text x="230" y="680" font-family="Arial, sans-serif" font-size="32" fill="#374151">demo@ramppay.com</text>
+  <rect x="200" y="760" width="680" height="96" rx="16" fill="#f8fafc" stroke="#d1d5db"/>
+  <text x="230" y="820" font-family="Arial, sans-serif" font-size="32" fill="#374151">""""""""</text>
+  <rect x="200" y="920" width="680" height="100" rx="18" fill="#0f766e"/>
+  <text x="540" y="983" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" fill="#ffffff">Login</text>
+  <text x="540" y="1120" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#6b7280">Biometric unlock coming soon</text>
+</svg>

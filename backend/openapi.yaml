@@ -1,0 +1,189 @@
+openapi: 3.0.3
+info:
+  title: RampPay Lite Mock API
+  version: 1.0.0
+servers:
+  - url: http://localhost:5000
+paths:
+  /auth/login:
+    post:
+      summary: Local login
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password]
+              properties:
+                email: { type: string, format: email }
+                password: { type: string, minLength: 6 }
+      responses:
+        "200":
+          description: Session token
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/UserSession"
+  /budgets:
+    get:
+      summary: List budgets
+      security: [{ bearerAuth: [] }]
+      responses:
+        "200":
+          description: Budgets list
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/Budget" }
+    post:
+      summary: Create budget
+      security: [{ bearerAuth: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateBudgetRequest"
+      responses:
+        "201":
+          description: Created budget
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Budget"
+  /budgets/{id}:
+    put:
+      summary: Update budget
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UpdateBudgetRequest"
+      responses:
+        "200":
+          description: Updated budget
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Budget"
+    delete:
+      summary: Archive budget
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: string }
+      responses:
+        "204":
+          description: Archived
+  /budgets/{id}/transactions:
+    get:
+      summary: List transactions for budget
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: string }
+      responses:
+        "200":
+          description: Transactions list
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/Transaction" }
+    post:
+      summary: Create transaction for budget
+      security: [{ bearerAuth: [] }]
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: string }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateTransactionRequest"
+      responses:
+        "201":
+          description: Created transaction
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Transaction"
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: UUID
+  schemas:
+    UserSession:
+      type: object
+      required: [id, email, token]
+      properties:
+        id: { type: string }
+        email: { type: string }
+        token: { type: string }
+    Budget:
+      type: object
+      required:
+        [id, name, owner, totalLimit, spentAmount, remainingAmount, status, archived, createdAt, updatedAt]
+      properties:
+        id: { type: string }
+        name: { type: string }
+        owner: { type: string }
+        totalLimit: { type: number }
+        spentAmount: { type: number }
+        remainingAmount: { type: number }
+        status:
+          type: string
+          enum: [OK, WARNING, OVER_LIMIT]
+        archived: { type: boolean }
+        createdAt: { type: integer, format: int64 }
+        updatedAt: { type: integer, format: int64 }
+    Transaction:
+      type: object
+      required: [id, budgetId, amount, merchant, category, createdAt]
+      properties:
+        id: { type: string }
+        budgetId: { type: string }
+        amount: { type: number }
+        merchant: { type: string }
+        category: { type: string }
+        createdAt: { type: integer, format: int64 }
+        note: { type: string, nullable: true }
+    CreateBudgetRequest:
+      type: object
+      required: [name, totalLimit]
+      properties:
+        name: { type: string }
+        totalLimit: { type: number }
+    UpdateBudgetRequest:
+      type: object
+      required: [name, totalLimit]
+      properties:
+        name: { type: string }
+        totalLimit: { type: number }
+    CreateTransactionRequest:
+      type: object
+      required: [amount, merchant, category, createdAt]
+      properties:
+        amount: { type: number }
+        merchant: { type: string }
+        category: { type: string }
+        createdAt: { type: integer, format: int64 }
+        note: { type: string, nullable: true }
